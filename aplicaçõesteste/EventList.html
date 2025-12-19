@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h1>MANIPULANDO EVENTOS</h1>
+    <h2> COMANDO addEventListener() </h2>
+
+    <p>CLIQUE AQUI PARA PRODUZIR UM "Hello World!".</p>
+
+    <p id="ola"></p>
+
+    <script>
+        window.addEventListener("click", myFunction);
+
+        function myFunction() {
+            document.getElementById("ola").innerHTML = "Hello World";
+        }
+    </script>
+
+</body>
+
+</html>

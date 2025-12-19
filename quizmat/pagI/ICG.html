@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICG PROJETOS</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap");
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+        body {
+            background: linear-gradient(#0d0d0d, #212121);
+            font-family: "Raleway", sans-serif;
+            color: #d6dfed;
+        }
+        
+        body a {
+            text-decoration: none;
+            color: #fff
+        }
+        
+        li {
+            text-decoration: none;
+            list-style: none;
+        }
+        
+        div.container {
+            height: 9%;
+            font-family: "Raleway", sans-serif;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(#0d0d0d, #212121);
+        }
+        
+        div.container a {
+            color: #fff;
+            text-decoration: none;
+            font: 20px Raleway;
+            margin: 0px 10px;
+            padding: 10px 10px;
+            position: relative;
+            z-index: 0;
+            cursor: pointer;
+        }
+        
+        .brown {
+            background: #000;
+        }
+        /* Highlight text out  */
+        
+        div.highlightTextOut a {
+            color: rgba(255, 255, 255, 0.445);
+        }
+        
+        div.highlightTextOut a:before,
+        div.highlightTextIn a:before {
+            position: absolute;
+            color: #fff;
+            font-weight: 800;
+            top: 0px;
+            left: 0px;
+            padding: 10px;
+            overflow: hidden;
+            content: attr(alt);
+            transition: all 0.3s;
+            transform: scale(0.8);
+            opacity: 0;
+        }
+        
+        div.highlightTextOut a:hover:before,
+        div.highlightTextIn a:hover:before {
+            transform: scale(1);
+            opacity: 1;
+        }
+        /* Highlight text in  */
+        
+        div.highlightTextIn a {
+            color: rgba(0, 0, 0, 0.4);
+        }
+        
+        div.highlightTextIn a:before {
+            transform: scale(1.2);
+        }
+        
+        .dropdow {
+            background: linear-gradient;
+            padding: 1px;
+        }
+        
+        .socials a {
+            color: white;
+            font-size: 24px;
+            gap: 20px;
+        }
+        
+        div.main {
+            font-family: Times, Times New Roman, serif;
+            text-align: center;
+            display: flex;
+            background: linear-gradient;
+            position: relative;
+        }
+        
+        .card-group {
+            display: flex;
+            background: linear-gradient;
+        }
+        
+        .card-group img {
+            display: fixed;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            width: 150px;
+        }
+        
+        .card-group img {
+            display: fixed;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            width: 150px;
+        }
+        
+        img:hover {
+            box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5);
+        }
+        
+        marquee {
+            background: linear-gradient;
+        }
+        
+        .card2 {
+            background: linear-gradient;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+            margin-left: 50%;
+            margin-right: 50%;
+            padding: 5%;
+            margin: 1%;
+            width: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .card-groupe {
+            display: flex;
+            background: linear-gradient;
+        }
+        
+        .card-groupe img {
+            display: fixed;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            width: 450px;
+        }
+        
+        .card-groupe video {
+            display: fixed;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            width: 400px;
+        }
+        
+        textarea {
+            background-color: blueviolet
+        }
+        
+        .card {
+            background: linear-gradient(linear-gradient, #212121);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            margin: 10px;
+            width: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .background {
+            background: linear-gradient(#0d0d0d, #212121);
+            position: absolute;
+            z-index: -1;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+        
+        svg {
+            display: flex;
+            position: relative;
+            margin: 250px;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 50%;
+            transform: scaleY(3) scaleX(2.25);
+            transform-origin: bottom;
+            box-sizing: border-box;
+            pointer-events: none;
+        }
+        
+        .sv {
+            display: flex;
+            position: inline;
+            margin: 250px;
+        }
+        
+        @media (width < 420px) {
+            section {
+                padding-left: 0;
+                gap: 20px;
+            }
+            footer {
+                height: 300px;
+            }
+            .links {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container brown highlightTextOut">
+            <button style="background-color: transparent;"><a>IGOR</a></button>
+            <a href="/quizmat/pagI/ICG.html" alt="PAGINA">PAGINA</a>
+            <a href="/quizmat/pagI/ICG.html" alt="INICIAL">INICIAL</a>
+            <a href="/quizmat/pagI/contmat.html" MATEMÁTICA ">MATEMÁTICA</a>
+            <a href="/quizmat/pagI/contfisica.html "FÍSICA ">FÍSICA</a>
+            <a href="/quizmat/pagI/jogos.html" JOGOS ">JOGOS</a>
+            <a href="https://api.whatsapp.com/message/GLRXUSHTNSPSM1?autoload=1&app_absent=0 " alt="CONTATO ">CONTATO</a>
+            <a href=" " alt="PORTFOLIO ">PORTFOLIO</a>
+            <a href="/quizmat/outraspaginas/igor.html " alt="SOBRE ">SOBRE</a>
+            <button style="background-color: blueviolet; ">ENTRAR</button>
+            <button style="background-color: blueviolet; ">CADASTRO</button>
+        </div>
+    </nav>
+    <main>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3911623873848871 "crossorigin="anonymous "></script>
+        <!-- bloco1 -->
+        <ins class="adsbygoogle "style="display:block "data-ad-client="ca-pub-3911623873848871 "data-ad-slot="8650021298 "data-ad-format="auto "data-full-width-responsive="true "></ins>
+        <script> (adsbygoogle = window.adsbygoogle || []).push({});</script>
+        <div class="main ">
+            <marquee>
+                <h5>ESTUDE MATEMÁTICA, INFORMÁTICA E FÍSICA.</h5>
+            </marquee>
+        </div>
+        <div class="card-groupe ">
+            <div class="card2 ">
+                <div class="card-body ">
+                    <li><a href="# "><i class="ri-instagram-fill icon "></i></a></li>
+                    <li><a href="# "><i class="ri-linkedin-box-fill icon "></i></a></li>
+                    <li><a href="# "><i class="ri-github-fill icon "></i></a></li>
+                    <li><a href="# "><i class="ri-whatszap-fill icon "></i></a></li>
+                    <li><a href="# "><i class="ri-home-7-line "></i></a></li>
+                    <li><a href="# "><i class="ri-information-line "></i></i></a></li>
+                    <li><a href="# "><i class="ri-book-fill "></i></a></li>
+                    <li><a href="# "><i class="ri-feedback-line "></i></a></li>
+                    <li>
+                        <a href="https://www.google.com/maps/dir/Coluna,+MG//@-18.2316208,-42.8792998,13z/data=!4m8!4m7!1m5!1m1!1s0xae0afc86199fed:0xfb22cbf1d752282c!2m2!1d-42.8380999!2d-18.2317067!1m0?entry=ttu&g_ep=EgoyMDI0MTIwMi4wIKXMDSoASAFQAw%3D%3D
+                "><i class="ri-map-pin-user-line "></i></a>
+                    </li>
+                </div>
+                <div class="card-body ">
+                    <video width="320 " height="240 " controls>
+                      <source src="/quizmat/videos/bv.mp4 "type="video/mp4 ">
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-group ">
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">CRIE SEU SITE</textarea>
+                    <img src="/quizmat/imgs/site.png ">
+                    <h5 class="card-text ">Sites para empresas</h5>
+                    <h5 class="card-text ">Sites para post de informações</h5>
+                    <h5 class="card-text ">Sites para influenciadores(Blog)</h5>
+                    <h5 class="card-text "><small class="text-muted ">Entre em contato</small></h5>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">OFFICE 365</textarea>
+                    <img src="/quizmat/imgs/office.png ">
+                    <h5>Office 365</h5>
+                    <a href=" ">
+                        <h5>Acesso a lista de atalho</h5>
+                    </a>
+                    <a href=" ">
+                        <h5>Acesso a lista de formulas</h5>
+                    </a>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">ENEM</textarea>
+                    <img src="/quizmat/imgs/enem.png ">
+                    <a href=" https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos ">
+                        <h5>Provas anteriores</h5>
+                    </a>
+                    <a href=" ">
+                        <h5>Estude para o Enem</h5>
+                    </a>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">OLIMPÍADAS</textarea>
+                    <img src="/quizmat/imgs/olimp.png ">
+                        <h5>
+                        <ul class="olimp ">
+                            <li><a href="http://www.obmep.org.br/ ">OBMEP</a></li>
+                            <li><a href="https://www.obm.org.br/ ">OBM</a></li>
+                            <li><a href="https://www.cangurudematematicabrasil.com.br/ ">CANGURU</a></li>
+                            <li><a href="https://olimpiadamandacaru.com.br/ ">MANDACARU</a></li>
+                            <li><a href="https://olimpiadasinternacionais.org/amo/ ">AMO</a></li>
+                            <li><a href="https://olimpiadasinternacionais.org/produto/smc/ ">SINGA</a></li>
+                            <li>
+                                <a href="# "></a>
+                            </li>
+                            <li>
+                                <a href="# "></a>
+                            </li>
+                        </ul>
+                    </h5>
+                </div>
+            </div>
+        </div>
+        <div class="card-group ">
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">OUTLET</textarea>
+                    <img src="/quizmat/imgs/OV.jpg ">
+                    <h5 class="card-text ">Loja Online</h5>
+                    <h5 class="card-text "></h5>
+                    <h5 class="card-text "></h5>
+                    <h5 class="card-text "><small class="text-muted "></small></h5>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">ITALO PERSONAL</textarea>
+                    <img src="/quizmat/imgs/ita.png ">
+                    <h5>Treinos personalizados</h5>
+                    <a href=" ">
+                        <h5></h5>
+                    </a>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">AULAS PARTICULARES</textarea>
+                    <img src="/quizmat/imgs/ms.png ">
+                    <a href="/quizmat/outraspaginas/igor.html ">
+                        <h5>Entre em contato</h5>
+                    </a>
+                </div>
+            </div>
+            <div class="card ">
+                <div class="card-body ">
+                    <textarea class="card ">AULAS</textarea>
+                    <img src="/quizmat/imgs/you.png ">
+                    <a href="https://www.youtube.com/ ">
+                        <h5>Youtube</h5>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="background ">
+            <svg version="1.1 " xmlns="http://www.w3.org/2000/svg " xmlns:xlink="http://www.w3.org/1999/xlink " x="0px " y="0px " width="50% " height="50% " viewBox="0 0 1600 900 ">
+            <defs>
+              <linearGradient id="bg " x2="0% " y2="100% ">
+                <stop
+                  offset="0% "
+                  style="stop-color: rgba(62, 120, 214, 0.6) "
+                ></stop>
+                <stop
+                  offset="100% "
+                  style="stop-color: rgba(38, 89, 190, 0.06) "
+                ></stop>
+              </linearGradient>
+              <path
+                id="wave "
+                fill="url(#bg) "
+                d="M-363.852,502.589c0,0,236.988-41.997,505.475,0 s371.981,38.998,575.971,0s293.985-39.278,505.474,5.859s493.475,48.368,716.963-4.995v560.106H-363.852V502.589z "
+              />
+            </defs>
+            <g>
+              <use xlink:href="#wave " opacity=".3 ">
+                <animateTransform
+                  attributeName="transform "
+                  attributeType="XML "
+                  type="translate "
+                  dur="8s "
+                  calcMode="spline "
+                  values="270 230; -334 180; 270 230 "
+                  keyTimes="0; .5; 1 "
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0 "
+                  repeatCount="indefinite "
+                />
+              </use>
+              <use xlink:href="#wave " opacity=".6 ">
+                <animateTransform
+                  attributeName="transform "
+                  attributeType="XML "
+                  type="translate "
+                  dur="6s "
+                  calcMode="spline "
+                  values="-270 230;243 220;-270 230 "
+                  keyTimes="0; .6; 1 "
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0 "
+                  repeatCount="indefinite "
+                />
+              </use>
+              <use xlink:href="#wave " opacty=".9 ">
+                <animateTransform
+                  attributeName="transform "
+                  attributeType="XML "
+                  type="translate "
+                  dur="4s "
+                  calcMode="spline "
+                  values="0 230;-140 200;0 230 "
+                  keyTimes="0; .4; 1 "
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0 "
+                  repeatCount="indefinite "
+                />
+              </use>
+            </g>
+          </svg>
+        </div>
+    </footer>
+</body>
+
+</html>

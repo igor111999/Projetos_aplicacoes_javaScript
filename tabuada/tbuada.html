@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Jogo da Tabuada</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+        }
+        
+        #areadjogo {
+            margin-top: 50px;
+        }
+        
+        #pergunta {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        input[type="number"] {
+            font-size: 18px;
+            padding: 5px;
+            width: 80px;
+        }
+        
+        button {
+            font-size: 16px;
+            padding: 8px 15px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+        
+        #feedback {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+        
+        .card {
+            background: linear-gradient(gold, #212121);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            margin: 10px;
+            width: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card ">
+        <h1>Jogo da Tabuada</h1>
+        <div id="areadjogo">
+            <div id="pergunta"></div>
+            <input type="number" id="resposta">
+            <button onclick="checkresposta()">Responder</button>
+            <div id="feedback"></div>
+        </div>
+    </div>
+    <script>
+        let num1, num2, respostadocorreta;
+
+        function gerarpergunta() {
+            num1 = Math.floor(Math.random() * 10) + 1;
+            num2 = Math.floor(Math.random() * 10) + 1;
+            respostadocorreta = num1 * num2;
+            document.getElementById("pergunta").textContent = `${num1} x ${num2} = ?`;
+            document.getElementById("resposta").value = "";
+            document.getElementById("feedback").textContent = "";
+        }
+
+        function checkresposta() {
+            const respostadousuario = parseInt(document.getElementById("resposta").value);
+            const avaliar = document.getElementById("avaliar");
+
+            if (isNaN(respostadousuario)) {
+                avaliar.textContent = "Por favor, insira um número.";
+                avaliar.style.color = "red";
+                return;
+            }
+
+            if (respostadousuario === respostadocorreta) {
+                avaliar.textContent = "Correto!";
+                avaliar.style.color = "green";
+                setTimeout(gerarpergunta, 1500); // Gera uma nova pergunta após 1.5 segundos
+            } else {
+                avaliar.textContent = `Errado. A resposta correta é, ${respostadocorreta}`;
+                avaliar.style.color = "red";
+                setTimeout(gerarpergunta, 1500); // Gera uma nova pergunta após 1.5 segundos
+            }
+        }
+        // Inicia o jogo
+        gerarpergunta();
+    </script>
+</body>
+
+</html>

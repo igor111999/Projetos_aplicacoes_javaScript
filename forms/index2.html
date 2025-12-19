@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="body">
+    <script>
+        function validacaoformulario() {
+            let x = document.forms["Form"]["name"].value;
+            if (x == "") {
+                alert("O campo do fomulario esta vazio");
+                return false;
+            } else {
+                nome = document.getElementById("name").value;
+                alert("seja bem vindo " + nome);
+                const escola = document.createElement("p");
+                const imgg = document.createElement("img");
+                const boasv = document.createElement("button");
+                boasv.innerHTML = "brinde de boas vindas";
+                escola.innerHTML = "CURSO TECNICO DE INFORMATICA.";
+                document.getElementById("h2").appendChild(escola);
+                document.getElementById("h2").appendChild(boasv);
+                return false;
+            }
+        }
+
+        function inserindov() {
+            document.getElementById("p1").innerHTML = "@ informatica";
+            const escola = document.createElement("p");
+            escola.innerHTML = "projeto";
+            document.getElementById("p1").appendChild(escola);
+            const pergunta1 = document.createElement("button");
+            pergunta1.type = "number";
+            document.body.appendChild(pergunta1);
+            const prof = document.createElement("h1");
+            prof.innerText = "Heroina Torres";
+            document.body.appendChild(prof);
+            document.getElementById("p1").innerHTML = "igor";
+        }
+    </script>
+
+    <button type="button" onclick="document.getElementById('body').style.backgroundColor = 'black'"> Modo Escuro</button>
+    <button type="button" onclick="document.getElementById('body').style.backgroundColor = 'white'"> Modo claro</button>
+    <button type="button" onclick="inserindov()">inserir</button>
+    <h2 id="h1">JavaScript Validação de formulario</h2>
+    <h2 id="h2"></h2>
+    <form name="Form" onsubmit="return validacaoformulario()" method="post">
+        <input type="text" name="name" id="name">
+        <input type="submit" value="Submit">
+    </form>
+    <p id="p1"></p>
+</body>
+
+</html>

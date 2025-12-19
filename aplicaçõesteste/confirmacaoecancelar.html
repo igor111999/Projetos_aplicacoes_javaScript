@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+
+
+    <p>Clique no botão para exibir uma caixa de confirmação.</p>
+
+    <button onclick="Teste()">Try it</button>
+
+    <p id="demo"></p>
+
+    <script>
+        function Teste() {
+            let text = "cancela ou aceita";
+            if (confirm(text) == true) {
+                text = "aceitoooooou!";
+            } else {
+                text = "canceloooooou!";
+            }
+            document.getElementById("demo").innerHTML = text;
+        }
+    </script>
+
+</body>
+
+</html>

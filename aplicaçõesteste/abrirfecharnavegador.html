@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>Use open() para abrir uma janela e close() para fechá-la</h2>
+
+    <button onclick="abrir()">ABRIR JANELA DO NAVEGADOR</button>
+    <button onclick="fechar()">FECHAR JANELA DO NAVEGADOR</button>
+
+    <script>
+        let manipular;
+
+        function abrir() {
+            manipular = window.open("", "", "width=200,height=100");
+        }
+
+        function fechar() {
+            myWindow.close();
+        }
+    </script>
+
+</body>
+
+</html>
